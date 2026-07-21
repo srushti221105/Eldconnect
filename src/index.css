@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Poppins", system-ui, sans-serif;
+
+  --color-cream-panel: #fff8e8;
+  --color-page-bg: #eef2f7;
+  --color-navy: #1b3464;
+  --color-navy-dark: #152a52;
+  --color-gold: #f5b800;
+  --color-gold-light: #fff3cc;
+  --color-gold-pale: #fef9e7;
+  --color-gold-glow: #ffe082;
+  --color-muted: #9ca3af;
+  --color-subtle: #6b7280;
+
+  --color-role-admin-card: #e8edf5;
+  --color-role-admin-icon: #475569;
+  --color-role-admin-text: #334155;
+
+  --color-role-receptionist-card: #dbeafe;
+  --color-role-receptionist-icon: #2563eb;
+  --color-role-receptionist-text: #1d4ed8;
+
+  --color-role-caregiver-card: #dcfce7;
+  --color-role-caregiver-icon: #16a34a;
+  --color-role-caregiver-text: #15803d;
+
+  --color-role-doctor-card: #f3e8ff;
+  --color-role-doctor-icon: #9333ea;
+  --color-role-doctor-text: #7e22ce;
+
+  --color-role-resident-card: #ffedd5;
+  --color-role-resident-icon: #ea580c;
+  --color-role-resident-text: #c2410c;
+
+  --color-role-family-card: #cffafe;
+  --color-role-family-icon: #0891b2;
+  --color-role-family-text: #0e7490;
+
+  --color-role-volunteer-card: #fce7f3;
+  --color-role-volunteer-icon: #db2777;
+  --color-role-volunteer-text: #be185d;
+
+  --color-role-donor-card: #ecfccb;
+  --color-role-donor-icon: #65a30d;
+  --color-role-donor-text: #4d7c0f;
+}
+
+@layer base {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+    margin: 0;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}

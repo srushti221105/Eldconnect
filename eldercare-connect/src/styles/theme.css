@@ -1,0 +1,22 @@
+:root {
+  --primary: #0a2e63;
+  --primary-light: #1d4f91;
+
+  --background: #eef2f7;
+
+  --cream: #fff8e8;
+
+  --yellow: #ffc107;
+
+  --white: #ffffff;
+
+  --text: #1f2937;
+
+  --gray: #6b7280;
+
+  --border-radius: 24px;
+
+  --panel-radius: 32px;
+
+  --transition: 300ms ease;
+}
